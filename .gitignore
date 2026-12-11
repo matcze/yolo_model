@@ -1,0 +1,5 @@
+__pycache__/
+samples/*
+models/
+output/images/*
+output/videos/*
