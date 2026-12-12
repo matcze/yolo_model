@@ -7,19 +7,19 @@ This application uses a pretrained YOLOv8 model to detect objects in images, vid
 The project uses Ultralytics to load the pretrained YOLOv8 model and perform object detection, while OpenCV handles image processing, video capture, visualization, and displaying detection results.
 
 ## Features
-Image Detection: Detect and identify objects in static images.
-Video Detection: Process video files frame by frame and visualize detected objects.
-Real-Time Webcam Detection: Perform object detection using a live webcam stream.
-Confidence Threshold: Adjust the minimum confidence score required for a detection.
-Bounding Boxes: Display detected objects with bounding boxes, class labels, and confidence scores.
-Detection Statistics: Display object counts and FPS during video processing.
+Image Detection: Detect and identify objects in static images.<br>
+Video Detection: Process video files frame by frame and visualize detected objects.<br>
+Real-Time Webcam Detection: Perform object detection using a live webcam stream.<br>
+Confidence Threshold: Adjust the minimum confidence score required for a detection.<br>
+Bounding Boxes: Display detected objects with bounding boxes, class labels, and confidence scores.<br>
+Detection Statistics: Display object counts and FPS during video processing.<br>
  
 
 ## Technologies Used
-   Python – Main programming language.
-   YOLOv8 – Pretrained object detection model.
-   Ultralytics – YOLO model loading and inference.
-   OpenCV – Image and video processing and visualization.
+   Python – Main programming language.<br>
+   YOLOv8 – Pretrained object detection model.<br>
+   Ultralytics – YOLO model loading and inference.<br>
+   OpenCV – Image and video processing and visualization.<br>
 
 ## Project Structure
 ```
@@ -129,25 +129,25 @@ Run the application from the project root directory.
 
    The application is divided into separate modules, each responsible for a specific task.
 ```
-git 
-   main.py
-      |
-      v
-   detector.py
-      |
-      v
-   +-----------------------+
-   |                       |
-   v                       v
+
+                  main.py
+                     |
+                     v
+                  detector.py
+                     |
+                     v
+         +-----------------------+
+         |                       |
+         v                       v
    image_processor.py   video_processor.py
-   |                       |
-   +-----------+-----------+
-               |
-               v
-            utils.py
-               |
-               v
-         OpenCV Output
+         |                       |
+         +-----------+-----------+
+                     |
+                     v
+                  utils.py
+                     |
+                     v
+               OpenCV Output
 ```
 ## Module Responsibilities
    File	Description: 
@@ -159,15 +159,16 @@ git
    - config.py	Stores model paths, confidence thresholds, and application settings.
 
 ## How It Works
-   The application loads the pretrained YOLOv8 model.
-   An image or video frame is passed to the model.
-   YOLOv8 performs object detection and returns predictions.
-   Predictions are extracted, including class labels, confidence scores, and bounding box coordinates.
-   OpenCV draws bounding boxes and labels around detected objects.
-   Detection results are displayed or saved to the output directory.
-   Future Improvements
+   The application loads the pretrained YOLOv8 model.<br>
+   An image or video frame is passed to the model.<br>
+   YOLOv8 performs object detection and returns predictions.<br>
+   Predictions are extracted, including class labels, confidence scores, and bounding box coordinates.<br>
+   OpenCV draws bounding boxes and labels around detected objects.<br>
+   Detection results are displayed or saved to the output directory.<br>
 
-## Possible extensions for this project include:
+## Future improvments
+
+Possible extensions for this project include:
    - Object tracking.
    - Custom-trained YOLO models.
    - Filtering detections by object class.
