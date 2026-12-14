@@ -18,13 +18,13 @@ Detection Statistics: Display object counts and FPS during video processing.<br>
    YOLOv8 – Pretrained object detection model.<br>
    Ultralytics – YOLO model loading and inference.<br>
    OpenCV – Image and video processing and visualization.<br>
-
+```
 | -------------- | ------------------------------------------------| 
 | Python         | Main programming language.                      | 
 | YOLOv8         | Pretrained object detection model.              | 
 | Ultralytics    | YOLO model loading and inference.               | 
 | OpenCV         | Image and video processing and visualization.   | 
-
+```
 ## Project Structure
 ```
 yolo-model/
