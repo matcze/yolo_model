@@ -5,7 +5,7 @@ A simple computer vision project built with Python, YOLOv8, and OpenCV. This app
 The project uses Ultralytics to load the pretrained YOLOv8 model and perform object detection, while OpenCV handles image processing, video capture, visualization, and displaying detection results.
 
 ## Features
-1. Image Detection: Detect and identify objects in static images.<br>.
+1. Image Detection: Detect and identify objects in static images.<br>
 2. Video Detection: Process video files frame by frame and visualize detected objects.<br>
 3. Real-Time Webcam Detection: Perform object detection using a live webcam stream.<br>
 4. Confidence Threshold: Adjust the minimum confidence score required for a detection.<br>
@@ -75,7 +75,7 @@ yolo-model/
    ```
 4. Download the pretrained YOLOv8 model
 
-   Download the yolov8n.pt pretrained weights and place the file inside the models/ directory.
+   Download the yolov8n.pt pretrained weights and place the file inside the models/directory.
    ```
    https://docs.ultralytics.com/models/yolov8
    ```
@@ -169,11 +169,11 @@ Detection results are displayed or saved to the output directory.<br>
 ## Future improvments
 
 Possible extensions for this project include:
-- [ ]Object tracking.
-- [ ]Custom-trained YOLO models.
-- [ ]Filtering detections by object class.
-- [ ]Exporting detection statistics to CSV.
-- [ ]Performance optimization for real-time detection.
+- Object tracking.
+- Custom-trained YOLO models.
+- Filtering detections by object class.
+- Exporting detection statistics to CSV.
+- Performance optimization for real-time detection.
 
 ## License
    This project is intended for educational and portfolio purposes. Check the applicable Ultralytics licensing terms before distributing or using the pretrained model commercially.
