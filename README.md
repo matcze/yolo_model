@@ -5,26 +5,23 @@ A simple computer vision project built with Python, YOLOv8, and OpenCV. This app
 The project uses Ultralytics to load the pretrained YOLOv8 model and perform object detection, while OpenCV handles image processing, video capture, visualization, and displaying detection results.
 
 ## Features
-Image Detection: Detect and identify objects in static images.<br>
-Video Detection: Process video files frame by frame and visualize detected objects.<br>
-Real-Time Webcam Detection: Perform object detection using a live webcam stream.<br>
-Confidence Threshold: Adjust the minimum confidence score required for a detection.<br>
-Bounding Boxes: Display detected objects with bounding boxes, class labels, and confidence scores.<br>
-Detection Statistics: Display object counts and FPS during video processing.<br>
+1. Image Detection: Detect and identify objects in static images.<br>.
+2. Video Detection: Process video files frame by frame and visualize detected objects.<br>
+3. Real-Time Webcam Detection: Perform object detection using a live webcam stream.<br>
+4. Confidence Threshold: Adjust the minimum confidence score required for a detection.<br>
+5. Bounding Boxes: Display detected objects with bounding boxes, class labels, and confidence scores.<br>
+6. Detection Statistics: Display object counts and FPS during video processing.<br>
  
 
 ## Technologies Used
-   Python – Main programming language.<br>
-   YOLOv8 – Pretrained object detection model.<br>
-   Ultralytics – YOLO model loading and inference.<br>
-   OpenCV – Image and video processing and visualization.<br>
-```
-| -------------- | ------------------------------------------------| 
-| Python         | Main programming language.                      | 
-| YOLOv8         | Pretrained object detection model.              | 
-| Ultralytics    | YOLO model loading and inference.               | 
-| OpenCV         | Image and video processing and visualization.   | 
-```
+
+| Technology | Purpose | Description |
+|:-----------|:--------|:------------|
+| Python | Programming Language | Core language used to develop the application. |
+| YOLOv8 | Object Detection | Pretrained model used to detect and classify objects. |
+| Ultralytics | Model Framework | Provides YOLO model loading, configuration, and inference. |
+| OpenCV | Image & Video Processing | Handles image and video input, processing, and visualization of detection results. |
+
 ## Project Structure
 ```
 yolo-model/
@@ -92,29 +89,29 @@ Run the application from the project root directory.
 1. Image Detection
 
    Detect objects in an image:
-```
+   ```
    python main.py --mode image --source samples/test.jpg
-```
+   ```
    The processed image will be saved in:
-```
+   ```
    output/images/result.jpg
-```
+   ```
 2. Video Detection
 
    Process a video file:
-```
+   ```
    python main.py --mode video --source samples/test.mp4
-```
+   ```
    The processed video will be saved in:
-```
+   ```
    output/videos/result.mp4
-```
+   ```
 3. Real-Time Webcam Detection
 
    Start object detection using your webcam:
-```
+   ```
    python main.py --mode webcam
-```
+   ```
    Note: Press Q to stop webcam detection and close the application.
 
 4. Change the Confidence Threshold
@@ -123,9 +120,9 @@ Run the application from the project root directory.
 
    For example, to set the threshold to 0.65:
 
-```
+   ```
    python main.py --mode webcam --conf 0.65
-```
+   ```
    A higher threshold makes detection more selective, while a lower threshold allows more predictions to be displayed.
 
 ## Project Architecture
@@ -162,21 +159,21 @@ Run the application from the project root directory.
    - config.py	Stores model paths, confidence thresholds, and application settings.
 
 ## How It Works
-   > The application loads the pretrained YOLOv8 model.<br>
-   > An image or video frame is passed to the model.<br>
-   > YOLOv8 performs object detection and returns predictions.<br>
-   > Predictions are extracted, including class labels, confidence scores, and bounding box coordinates.<br>
-   > OpenCV draws bounding boxes and labels around detected objects.<br>
-   > Detection results are displayed or saved to the output directory.<br>
+The application loads the pretrained YOLOv8 model.<br>
+An image or video frame is passed to the model.<br>
+YOLOv8 performs object detection and returns predictions.<br>
+Predictions are extracted, including class labels, confidence scores, and bounding box coordinates.<br>
+OpenCV draws bounding boxes and labels around detected objects.<br>
+Detection results are displayed or saved to the output directory.<br>
 
 ## Future improvments
 
 Possible extensions for this project include:
-   - Object tracking.
-   - Custom-trained YOLO models.
-   - Filtering detections by object class.
-   - Exporting detection statistics to CSV.
-   - Performance optimization for real-time detection.
+- [ ]Object tracking.
+- [ ]Custom-trained YOLO models.
+- [ ]Filtering detections by object class.
+- [ ]Exporting detection statistics to CSV.
+- [ ]Performance optimization for real-time detection.
 
 ## License
    This project is intended for educational and portfolio purposes. Check the applicable Ultralytics licensing terms before distributing or using the pretrained model commercially.
