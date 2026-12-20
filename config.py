@@ -21,4 +21,4 @@ CONFIGURATION = {
     "BOX_COLOR": (0, 255, 0),
     "TEXT_COLOR": (255, 255, 255),
 }
-
+ 
