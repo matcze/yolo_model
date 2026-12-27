@@ -4,7 +4,7 @@ from image_processor import process_image
 from video_processor import process_video
 from config import CONFIGURATION
 
-
+ 
 def main():
 
     parser = argparse.ArgumentParser(
