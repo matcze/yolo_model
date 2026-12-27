@@ -5,7 +5,7 @@ from utils import (
     draw_detections,
     draw_statistics
 )
-
+ 
 
 def process_video(detector, source, output_path=None):
 
